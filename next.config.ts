@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Necesario para que pdf-parse funcione correctamente en API routes
+  serverExternalPackages: ['pdf-parse'],
 };
 
 export default nextConfig;
